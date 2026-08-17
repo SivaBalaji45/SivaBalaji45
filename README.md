@@ -1,5 +1,11 @@
 # 💫 About Me:
-I’m currently working on: Building responsive web applications with React.js and engineering deep learning models for text generation.<br>I’m looking to collaborate on: Front-end development projects or initiatives involving Generative AI and NLP.<br>I’m looking for help with: Scaling high-quality software solutions and mastering advanced cloud infrastructure like OCI and Azure.<br>I’m currently learning: Advanced concepts in Reinforcement Learning, Digital Image Processing, and AI Vector Search.<br>Ask me about: Web technologies like JavaScript and React, or my experience with the Web Speech API and Generative AI.<br>Fun fact: I am a multilingual developer who enjoys puzzle solving, photography, and UI design exploration
+I’m a Software Developer specializing in full-stack web development, Artificial Intelligence, Machine Learning, and Data Science.<br>
+I’m currently working on: Building full-stack applications with React.js, Node.js, Express.js, and MongoDB, while developing AI/ML solutions using Python, PyTorch, and TensorFlow.<br>
+I’m looking to collaborate on: Full-stack web development, Generative AI, NLP, Machine Learning, and AI-powered application projects.<br>
+I’m currently exploring: LLMs, Generative AI, Prompt Engineering, AI Vector Search, Deep Learning, and scalable cloud-based AI applications.<br>
+Ask me about: React.js, Node.js, the MERN stack, Python, Machine Learning, Deep Learning, NLP, Generative AI, and AI-powered applications.<br>
+Cloud & Certifications: Oracle OCI, Microsoft Azure AI, Google Cloud, IBM Cloud, Databricks, and AI Vector Search.<br>
+Fun fact: I enjoy UI/UX design, data visualization, photography, puzzle solving, and contributing to open-source projects.
 
 
 ## 🌐 Socials:
